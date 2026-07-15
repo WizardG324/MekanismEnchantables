@@ -1,0 +1,25 @@
+{
+  "required": true,
+  "package": "com.wizardg.mekanism_enchantables.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "enchantments.BlockBaseMixin",
+    "enchantments.BlockMekanismMixin",
+    "enchantments.IItemExtensionMixin",
+    "enchantments.ItemMixin",
+    "enchantments.TileEntityMekanismMixin",
+    "supports.EnchantmentHelperMixin",
+    "supports.EntityRobitMixin",
+    "supports.ItemRobitMixin",
+    "supports.TileEntityDigitalMinerMixin"
+  ],
+  "client": [
+    "renderer.BlockEntityRenderDispatcherMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}

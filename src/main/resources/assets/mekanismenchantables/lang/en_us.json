@@ -1,0 +1,13 @@
+{
+  "itemGroup.mekanismenchantables": "Example Mod Tab",
+  "block.mekanismenchantables.example_block": "Example Block",
+  "item.mekanismenchantables.example_item": "Example Item",
+
+  "mekanismenchantables.configuration.title": "Mekanism Enchantables Configs",
+  "mekanismenchantables.configuration.section.mekanismenchantables.common.toml": "MekanismEnchantables Configs",
+  "mekanismenchantables.configuration.section.mekanismenchantables.common.toml.title": "MekanismEnchantables Configs",
+  "mekanismenchantables.configuration.items": "Item List",
+  "mekanismenchantables.configuration.logDirtBlock": "Log Dirt Block",
+  "mekanismenchantables.configuration.magicNumberIntroduction": "Magic Number Text",
+  "mekanismenchantables.configuration.magicNumber": "Magic Number"
+}
