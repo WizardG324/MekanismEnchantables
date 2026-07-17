@@ -2,6 +2,7 @@ package com.wizardg.mekanism_enchantables.client.renderer;
 
 import com.mojang.blaze3d.vertex.PoseStack;
 import com.wizardg.mekanism_enchantables.util.EnchantmentTagUtil;
+import net.minecraft.client.Minecraft;
 import net.minecraft.client.renderer.MultiBufferSource;
 import net.minecraft.client.renderer.block.BlockRenderDispatcher;
 import net.minecraft.client.renderer.blockentity.BlockEntityRenderer;
@@ -25,7 +26,10 @@ public class TileEntityRendererFoilWrapper<T extends BlockEntity> implements Blo
     @Override
     public void render(@NotNull T tile, float partialTick, @NotNull PoseStack poseStack, @NotNull MultiBufferSource buffer, int light, int overlay) {
         if (internal != null) {
-            internal.render(tile, partialTick, poseStack, buffer, light, overlay);
+            Vec3 cameraPos = Minecraft.getInstance().gameRenderer.getMainCamera().getPosition();
+            if (internal.shouldRender(tile, cameraPos)) {
+                internal.render(tile, partialTick, poseStack, buffer, light, overlay);
+            }
         }
 
         if (EnchantmentTagUtil.isEnchanted(tile)) {
